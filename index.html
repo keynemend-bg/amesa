@@ -1,0 +1,428 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>A Mesa Como Território | Um ensaio ilustrado sobre jogos de tabuleiro</title>
+  <meta name="description" content="Um ensaio web ilustrado sobre a história, as escolas de design, a matemática dos dados e a vida social dos jogos de tabuleiro modernos.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,600;12..96,700;12..96,800&family=Plus+Jakarta+Sans:ital,wght@0,400;0,500;0,600;0,700;1,400&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="site-header" id="site-header">
+    <div class="header-inner">
+      <a href="#topo" class="brand-wordmark">A Mesa</a>
+      <nav class="site-nav" aria-label="Navegação do ensaio">
+        <a href="#origens">Origens</a>
+        <a href="#escolas">Escolas</a>
+        <a href="#acaso">Acaso</a>
+        <a href="#guilda">Guilda</a>
+        <a href="#ritual">Ritual</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="topo">
+    <!-- Abertura em tela cheia sangrando até y = 0 -->
+    <section class="hero" aria-label="Abertura do ensaio">
+      <div class="hero-media">
+        <img
+          src="assets/images/hero-tavern-table.jpg"
+          alt="Quatro heróis animais de fantasia reunidos em volta de um tabuleiro iluminado dentro de uma taverna verde-esmeralda"
+          width="1600"
+          height="900"
+          fetchpriority="high"
+        >
+        <div class="hero-scrim" aria-hidden="true"></div>
+      </div>
+
+      <div class="hero-content">
+        <h1 class="hero-title">A Mesa Como Território</h1>
+        <p class="hero-subtitle">Como tabuleiros, cartas e dois dados de seis lados transformam encontros comuns em histórias que ninguém esquece.</p>
+        <a href="#prologo" class="btn-primary">Começar a leitura</a>
+      </div>
+    </section>
+
+    <!-- Prólogo: coluna editorial focada -->
+    <section class="section section-light" id="prologo">
+      <div class="container reading-column">
+        <h2>O pacto silencioso de abrir uma caixa</h2>
+        <p>Existe um som particular que antecede qualquer grande partida. É o atrito lento da tampa de papelão subindo pelo vácuo, seguido pelo tilintar discreto de peças de madeira, fichas recortadas e um maço recém-embaralhado de cartas. Em poucos segundos, uma mesa de jantar comum deixa de ser apenas mobília e passa a funcionar como fronteira simbólica.</p>
+        <p>O historiador holandês Johan Huizinga batizou esse espaço temporário de círculo mágico. Dentro dele, regras arbitrárias ganham peso de lei e o tempo cotidiano suspende sua urgência. Ninguém precisa de telas luminosas ou algoritmos de recomendação para sustentar a atenção da sala; basta um tabuleiro bem desenhado e um objetivo compartilhado que coloque cada pessoa diante de escolhas com consequência real.</p>
+        <p>Nos últimos quinze anos, os jogos de tabuleiro deixaram o estigma de passatempo infantil restrito a trilhas de sorte para ocupar o centro de uma verdadeira renascença cultural e estética. Títulos contemporâneos provam que ilustração vibrante, humor afiado e profundidade tática não pertencem a mundos opostos. Basta observar o fascínio de jogos como <em>Here to Slay</em>: criaturas adoráveis com olhares travessos convidam qualquer recém-chegado à mesa, mas escondem por baixo da tinta um sistema feroz de alianças frágeis, sabotagens oportunas e leitura de risco.</p>
+
+        <blockquote class="editorial-quote">
+          <p>Um bom jogo de tabuleiro não é uma máquina de produzir vencedores; é uma arquitetura de decisões desenhada para revelar como pensamos quando olhamos nos olhos de quem joga conosco.</p>
+        </blockquote>
+
+        <p>Para compreender por que pedaços de papelão e resina continuam a disputar nossas noites em pleno século XXI, precisamos atravessar cinco milênios de tabuleiros gravados em pedra, entender o choque criativo entre duas grandes escolas de design moderno, abrir a matemática oculta por trás de dois dados e examinar a política humana que transforma cada grupo em uma guilda temporária.</p>
+      </div>
+    </section>
+
+    <!-- Capítulo: Origens + Linha do Tempo Interativa -->
+    <section class="section section-tint" id="origens">
+      <div class="container">
+        <div class="editorial-split">
+          <div class="split-prose">
+            <h2>Cinco mil anos de disputa sobre madeira e pedra</h2>
+            <p>Muito antes de existirem livros impressos ou moedas padronizadas, seres humanos já talhavam quadrados em tábuas de argila e calcário para simular viagens, destinos e conflitos. Nas tumbas do Egito Antigo, por volta de 3100 a.C., tabuleiros de <em>Senet</em> acompanhavam faraós na travessia para o além. Séculos depois, na Mesopotâmia, o <em>Jogo Real de Ur</em> consolidava uma estrutura de corrida, captura e casas seguras que ecoa até hoje em jogos familiares.</p>
+            <p>Enquanto o Mediterrâneo aperfeiçoava corridas guiadas por varetas de lançamento, a Ásia forjava dois monumentos do pensamento estratégico abstrato. O <em>Go</em>, surgido na China há mais de dois milênios, descobriu que regras mínimas sobre uma grade de interseções bastam para gerar um universo quase infinito de território e sacrifício. Na Índia do século VI, o <em>Chaturanga</em> organizou infantaria, cavalaria e elefantes em uma geometria que viajaria pela Pérsia até se transformar no xadrez europeu.</p>
+            <p>O salto moderno, porém, começou com uma ironia política. Em 1904, a inventora americana Elizabeth Magie patenteou <em>The Landlord's Game</em> para demonstrar como o monopólio fundiário empobrece comunidades inteiras. Três décadas mais tarde, sua mecânica foi adaptada e popularizada como <em>Monopoly</em>, celebrando exatamente a acumulação que ela pretendia criticar. Por quase todo o século XX, o público ocidental associou jogos de caixa a rolar dados, andar casas e torcer para não cair em armadilhas.</p>
+            <p>A ruptura definitiva chegou da Alemanha em 1995, quando Klaus Teuber lançou <em>Os Descobridores de Catan</em>. Em vez de eliminar jogadores ou prendê-los a um único percurso, o tabuleiro hexagonal mudava a cada partida, cada rolagem alimentava a economia de toda a mesa e a negociação direta substituía a espera passiva. A porta para o design contemporâneo estava escancarada.</p>
+          </div>
+
+          <figure class="split-figure">
+            <div class="media-frame ratio-3-2">
+              <img
+                src="assets/images/ancient-board-animals.jpg"
+                alt="Uma coruja estudiosa e um chacal estrategista inclinando-se sobre um tabuleiro antigo de pedra iluminado por tochas"
+                width="1200"
+                height="800"
+                loading="lazy"
+              >
+            </div>
+            <figcaption>Do Jogo Real de Ur ao tabuleiro hexagonal moderno, o impulso de traduzir destino e astúcia em geometria atravessa culturas inteiras.</figcaption>
+          </figure>
+        </div>
+
+        <!-- Bancada Interativa 1: Linha do Tempo da Mesa -->
+        <div class="workbench workbench-light" aria-labelledby="timeline-heading">
+          <div class="workbench-header">
+            <h3 id="timeline-heading">A evolução das mecânicas ao longo do tempo</h3>
+            <p>Selecione uma era abaixo para inspecionar o desenho estrutural do tabuleiro e o salto criativo que redefiniu o que significava jogar à mesa.</p>
+          </div>
+
+          <div class="segmented-track" role="tablist" aria-label="Eras históricas dos jogos de tabuleiro" id="timeline-tabs">
+            <button type="button" class="segment-item" role="tab" aria-selected="true" data-era="ur">Ur e Senet</button>
+            <button type="button" class="segment-item" role="tab" aria-selected="false" data-era="go">Go e Chaturanga</button>
+            <button type="button" class="segment-item" role="tab" aria-selected="false" data-era="landlord">O tabuleiro social</button>
+            <button type="button" class="segment-item" role="tab" aria-selected="false" data-era="catan">A virada de Catan</button>
+            <button type="button" class="segment-item" role="tab" aria-selected="false" data-era="indie">Era das guildas indie</button>
+          </div>
+
+          <div class="timeline-stage" id="timeline-panel" role="tabpanel" aria-live="polite">
+            <div class="timeline-diagram" id="timeline-svg-wrap" aria-hidden="true"></div>
+            <div class="timeline-copy">
+              <p class="timeline-period" id="timeline-period"></p>
+              <h3 class="timeline-era-title" id="timeline-title"></h3>
+              <p id="timeline-desc"></p>
+              <dl class="timeline-meta">
+                <div>
+                  <dt>Inovação central</dt>
+                  <dd id="timeline-breakthrough"></dd>
+                </div>
+                <div>
+                  <dt>Legado vivo</dt>
+                  <dd id="timeline-legacy"></dd>
+                </div>
+              </dl>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Capítulo: As Duas Grandes Escolas -->
+    <section class="section section-light" id="escolas">
+      <div class="container">
+        <div class="reading-column">
+          <h2>Eficiência alemã contra o drama da masmorra</h2>
+          <p>Quem frequenta lojas especializadas ou noites de jogatina logo esbarra em uma divisão histórica que moldou o vocabulário do hobby: o embate amigável entre a escola europeia, apelidada de <em>Eurogame</em>, e a tradição temática norte-americana, conhecida carinhosamente como <em>Ameritrash</em>.</p>
+          <p>Mais do que fronteiras geográficas, esses dois polos representam respostas diferentes à mesma pergunta fundamental: o que deve comandar a emoção de uma partida, a elegância matemática de um sistema justo ou a narrativa imprevisível de um mundo cheio de perigos?</p>
+        </div>
+
+        <figure class="wide-figure">
+          <div class="media-frame ratio-16-9">
+            <img
+              src="assets/images/euro-vs-ameritrash.jpg"
+              alt="Contraste ilustrado sobre uma longa mesa de madeira: à esquerda um texugo arquiteto organiza hexágonos e cubos de madeira sob luz clara; à direita um lobo guerreiro rola dados contra uma serpente marinha saindo de um mapa"
+              width="1600"
+              height="900"
+              loading="lazy"
+            >
+          </div>
+          <figcaption>Dois temperamentos da mesma mesa: o prazer silencioso de otimizar engrenagens de recursos frente ao espetáculo teatral de enfrentar monstros no limite da sorte.</figcaption>
+        </figure>
+
+        <div class="comparison-grid">
+          <article class="comparison-col">
+            <h3>A arquitetura dos Eurogames</h3>
+            <p>Nascidos na cultura familiar alemã do pós-guerra, os Eurogames rejeitam o conflito destrutivo e a eliminação precoce. Todos permanecem no jogo até o último turno, competindo indiretamente por espaços escassos de alocação de trabalhadores, rotas comerciais e motores de conversão de recursos.</p>
+            <ul class="prose-list">
+              <li>Informação aberta e regras enxutas que premiam planejamento de longo prazo.</li>
+              <li>Aleatoriedade controlada, geralmente revelada antes da decisão do jogador.</li>
+              <li>Vitória medida por pontos acumulados em múltiplas frentes estratégicas.</li>
+            </ul>
+          </article>
+
+          <article class="comparison-col">
+            <h3>O teatro dos jogos temáticos</h3>
+            <p>Inspirados em RPGs de mesa, ficção científica e fantasia épica, os jogos temáticos colocam a narrativa no banco do motorista. O objetivo não é equilibrar planilhas disfarçadas de fazendas medievais, mas sentir a adrenalina de segurar um corredor enquanto a horda avança ou trair um aliado no instante exato.</p>
+            <ul class="prose-list">
+              <li>Poderes assimétricos marcantes que dão identidade própria a cada personagem.</li>
+              <li>Confronto direto, negociação ruidosa e reviravoltas decididas no rolar dos dados.</li>
+              <li>Componentes expressivos e arte protagonizando o clima emocional da partida.</li>
+            </ul>
+          </article>
+        </div>
+
+        <div class="reading-column synthesis-block">
+          <h3>A convergência híbrida do presente</h3>
+          <p>A grande riqueza da geração atual está na recusa em escolher apenas um lado. Jogos como <em>Root</em> combinam ilustrações de fábula florestal com guerra assimétrica impiedosa. <em>Dune: Imperium</em> entrelaça alocação de trabalhadores com construção de baralho e tensão militar. Já <em>Here to Slay</em> condensa a fantasia de montar uma expedição contra monstros dentro de turnos rápidos de três pontos de ação, entregando economia tática enxuta para quem planeja e caos irresistível para quem adora interferir na jogada vizinha.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- Capítulo: A Matemática do Acaso (Banda escura dramática) -->
+    <section class="section section-dark" id="acaso">
+      <div class="container">
+        <div class="editorial-split split-reverse">
+          <div class="split-prose">
+            <h2>Por que dois dados criam mais suspense que um</h2>
+            <p>Poucos assuntos provocam debates tão apaixonados quanto o papel da sorte. Puristas da estratégia costumam acusar os dados de arruinar planos brilhantes; designers experientes sabem que o problema raramente é a presença do acaso, e sim o formato da curva de probabilidade escolhida para governá-lo.</p>
+            <p>Quando você lança um único dado de vinte lados, cada face carrega exatamente 5% de chance. Um resultado mínimo e um sucesso épico são igualmente prováveis, gerando uma montanha-russa plana e imprevisível. Quando um jogo substitui essa linha reta pela soma de dois dados de seis lados, o famoso 2d6 usado tanto em <em>Catan</em> quanto em <em>Here to Slay</em>, tudo muda de figura.</p>
+            <p>Existem 36 combinações possíveis ao rolar dois dados comuns, mas apenas uma forma de tirar 2 e seis formas distintas de chegar ao 7. Essa concentração central em formato de sino cria um contrato psicológico brilhante: o jogador consegue estimar riscos intuitivamente sem calculadora, ao mesmo tempo em que extremos raros preservam a esperança de milagres nos momentos desesperados.</p>
+            <p>O verdadeiro toque de mestre aparece quando o design acrescenta cartas de modificador sobre essa curva. Em <em>Here to Slay</em>, um simples bônus de +2 ou uma sabotagem rival de -2 no meio da curva desloca as chances em mais de vinte pontos percentuais. A sorte deixa de ser um veredito solitário e se transforma em um leilão tenso de recursos escondidos na mão de toda a mesa.</p>
+          </div>
+
+          <figure class="split-figure">
+            <div class="media-frame ratio-3-4">
+              <img
+                src="assets/images/dice-luck-strategy.jpg"
+                alt="Uma raposa aventureira equilibrando uma balança de latão com dois dados vermelhos brilhantes de um lado e peças de madeira empilhadas do outro sobre fundo verde-esmeralda estrelado"
+                width="900"
+                height="1200"
+                loading="lazy"
+              >
+            </div>
+            <figcaption>Entre o peso previsível do planejamento e o salto imprevisível dos dados, o bom design calibra onde a coragem compensa.</figcaption>
+          </figure>
+        </div>
+
+        <!-- Bancada Interativa 2: Simulador 2d6 + Modificadores -->
+        <div class="workbench workbench-dark" aria-labelledby="dice-lab-heading">
+          <div class="workbench-header">
+            <h3 id="dice-lab-heading">Laboratório de 2d6 e modificadores</h3>
+            <p>Ajuste a dificuldade da carta e o modificador aplicado pela mesa para enxergar como um único ponto desloca a curva de probabilidade de 36 resultados possíveis.</p>
+          </div>
+
+          <div class="dice-lab-grid">
+            <div class="dice-controls">
+              <div class="slider-group">
+                <div class="slider-label-row">
+                  <label for="target-slider">Alvo exigido pela carta</label>
+                  <output for="target-slider" id="target-output" class="tabular-num">8+</output>
+                </div>
+                <input type="range" id="target-slider" min="5" max="11" step="1" value="8">
+                <p class="control-hint">Em jogos de grupo e monstros, habilidades simples pedem 6+ ou 7+; monstros perigosos sobem para 9+ ou 10+.</p>
+              </div>
+
+              <div class="slider-group">
+                <div class="slider-label-row">
+                  <label for="modifier-slider">Modificador jogado na mesa</label>
+                  <output for="modifier-slider" id="modifier-output" class="tabular-num">+1</output>
+                </div>
+                <input type="range" id="modifier-slider" min="-2" max="4" step="1" value="1">
+                <p class="control-hint">Simula aliados fortalecendo a rolagem ou rivais jogando sabotagens antes da resolução.</p>
+              </div>
+
+              <div class="probability-readout">
+                <div class="prob-stat">
+                  <span class="prob-label">Chance real de sucesso</span>
+                  <strong class="prob-number tabular-num" id="prob-percent">58,3%</strong>
+                </div>
+                <div class="prob-stat">
+                  <span class="prob-label">Combinações favoráveis</span>
+                  <strong class="prob-fraction tabular-num" id="prob-combos">21 de 36</strong>
+                </div>
+              </div>
+
+              <div class="dice-action-area">
+                <button type="button" class="btn-primary" id="roll-dice-btn">Rolar dois dados</button>
+              </div>
+            </div>
+
+            <div class="dice-visual-panel">
+              <div class="bell-chart" id="bell-chart" role="img" aria-label="Distribuição de probabilidades da soma de dois dados de seis lados"></div>
+
+              <div class="dice-tray" aria-live="polite">
+                <div class="dice-pair">
+                  <div class="die-face" id="die-one" aria-label="Primeiro dado"></div>
+                  <span class="dice-operator" aria-hidden="true">+</span>
+                  <div class="die-face" id="die-two" aria-label="Segundo dado"></div>
+                  <span class="dice-operator" aria-hidden="true">=</span>
+                  <div class="dice-total tabular-num" id="dice-total">?</div>
+                </div>
+                <p class="dice-verdict" id="dice-verdict">Role os dados para testar sua leitura de risco com o modificador atual.</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Capítulo: A Arte de Montar uma Guilda -->
+    <section class="section section-light" id="guilda">
+      <div class="container">
+        <div class="reading-column">
+          <h2>Heróis fofos, facas afiadas e a política da mesa</h2>
+          <p>Poucos jogos contemporâneos ilustram tão bem o poder da direção de arte aliada à psicologia de grupo quanto <em>Here to Slay</em>. À primeira vista, o baralho parece um livro de fábulas ilustrado com animais destemidos em proporções cativantes: ursos de escudo em punho, raposas ladinas, gatos feiticeiros e lebres com alaúdes.</p>
+          <p>Essa escolha estética cumpre um papel mecânico deliberado. Ilustrações sombrias e cheias de tabelas costumam intimidar quem chega pela primeira vez à mesa; traços expressivos, cores vibrantes e silhuetas memoráveis convidam qualquer pessoa a escolher seu líder de guilda em dez segundos. A surpresa vem no segundo turno, quando a mesma carta encantadora permite roubar o melhor herói do vizinho ou anular sua jogada com um desafio direto.</p>
+          <p>Outro acerto estrutural está na dupla condição de vitória. Um jogador pode vencer reunindo seis classes diferentes de heróis em sua equipe ou abatendo três monstros perigosos. Como ninguém consegue perseguir os dois caminhos sem se expor, a mesa entra em um balé constante de leitura de intenções: quem está perto de fechar o conjunto de classes vira alvo de roubos; quem acumula bônus de combate atrai sabotagens na hora de enfrentar um chefe.</p>
+        </div>
+
+        <figure class="wide-figure">
+          <div class="media-frame ratio-16-9">
+            <img
+              src="assets/images/party-classes-tableau.jpg"
+              alt="Seis arquétipos de heróis animais lado a lado: urso guardião com escudo, guaxinim ladrão com gancho, gato mago com orbe arcano, lince patrulheiro com arco, lebre barda com alaúde e cão guerreiro com espada"
+              width="1600"
+              height="900"
+              loading="lazy"
+            >
+          </div>
+          <figcaption>Silhuetas claras e temperamentos distintos permitem reconhecer o papel de cada classe antes mesmo de ler o texto da carta.</figcaption>
+        </figure>
+
+        <!-- Bancada Interativa 3: Anatomia de um Grupo -->
+        <div class="workbench workbench-light" aria-labelledby="guild-heading">
+          <div class="workbench-header">
+            <h3 id="guild-heading">Anatomia de uma guilda equilibrada</h3>
+            <p>Explore o papel psicológico de cada arquétipo de classe e recrute até três heróis simultaneamente para observar como a composição muda o perfil tático da sua equipe.</p>
+          </div>
+
+          <div class="segmented-track" role="tablist" aria-label="Classes da guilda" id="class-tabs">
+            <button type="button" class="segment-item" role="tab" aria-selected="true" data-class="guardiao">Guardião</button>
+            <button type="button" class="segment-item" role="tab" aria-selected="false" data-class="mago">Mago</button>
+            <button type="button" class="segment-item" role="tab" aria-selected="false" data-class="ladrao">Ladrão</button>
+            <button type="button" class="segment-item" role="tab" aria-selected="false" data-class="bardo">Bardo</button>
+            <button type="button" class="segment-item" role="tab" aria-selected="false" data-class="patrulheiro">Patrulheiro</button>
+            <button type="button" class="segment-item" role="tab" aria-selected="false" data-class="guerreiro">Guerreiro</button>
+          </div>
+
+          <div class="guild-layout">
+            <div class="class-dossier" id="class-dossier" role="tabpanel" aria-live="polite">
+              <div class="class-header-row">
+                <h3 id="class-name">Guardião</h3>
+                <span class="class-archetype" id="class-archetype">O escudo paciente</span>
+              </div>
+              <p id="class-desc"></p>
+              <dl class="dossier-details">
+                <div>
+                  <dt>Ritmo de mesa</dt>
+                  <dd id="class-rhythm"></dd>
+                </div>
+                <div>
+                  <dt>Perfil de jogador atraído</dt>
+                  <dd id="class-player"></dd>
+                </div>
+              </dl>
+
+              <div class="recruit-panel">
+                <p class="recruit-prompt">Monte sua equipe de até três classes para analisar a sinergia:</p>
+                <div class="switch-grid" id="party-switches" role="group" aria-label="Recrutar classes para a equipe">
+                  <label class="class-switch">
+                    <input type="checkbox" value="guardiao" checked>
+                    <span class="switch-track" aria-hidden="true"></span>
+                    <span>Guardião</span>
+                  </label>
+                  <label class="class-switch">
+                    <input type="checkbox" value="mago" checked>
+                    <span class="switch-track" aria-hidden="true"></span>
+                    <span>Mago</span>
+                  </label>
+                  <label class="class-switch">
+                    <input type="checkbox" value="ladrao">
+                    <span class="switch-track" aria-hidden="true"></span>
+                    <span>Ladrão</span>
+                  </label>
+                  <label class="class-switch">
+                    <input type="checkbox" value="bardo" checked>
+                    <span class="switch-track" aria-hidden="true"></span>
+                    <span>Bardo</span>
+                  </label>
+                  <label class="class-switch">
+                    <input type="checkbox" value="patrulheiro">
+                    <span class="switch-track" aria-hidden="true"></span>
+                    <span>Patrulheiro</span>
+                  </label>
+                  <label class="class-switch">
+                    <input type="checkbox" value="guerreiro">
+                    <span class="switch-track" aria-hidden="true"></span>
+                    <span>Guerreiro</span>
+                  </label>
+                </div>
+                <p class="recruit-status tabular-num" id="recruit-status">3 de 3 vagas ocupadas na guilda</p>
+              </div>
+            </div>
+
+            <div class="synergy-panel">
+              <h3>Bússola de sinergia da equipe</h3>
+              <div class="radar-wrap" id="synergy-radar-wrap">
+                <svg viewBox="-26 0 372 280" class="synergy-svg" role="img" aria-label="Gráfico de equilíbrio entre Controle, Caos, Economia e Diplomacia">
+                  <g class="radar-grid">
+                    <polygon points="160,36 264,140 160,244 56,140" />
+                    <polygon points="160,70 230,140 160,210 90,140" />
+                    <polygon points="160,105 195,140 160,175 125,140" />
+                    <line x1="160" y1="36" x2="160" y2="244" />
+                    <line x1="56" y1="140" x2="264" y2="140" />
+                  </g>
+                  <polygon id="synergy-polygon" class="radar-shape" points="160,70 220,140 160,210 100,140" />
+                  <circle id="pt-controle" class="radar-dot" cx="160" cy="70" r="5" />
+                  <circle id="pt-caos" class="radar-dot" cx="220" cy="140" r="5" />
+                  <circle id="pt-economia" class="radar-dot" cx="160" cy="210" r="5" />
+                  <circle id="pt-diplomacia" class="radar-dot" cx="100" cy="140" r="5" />
+                  <text x="160" y="22" text-anchor="middle" class="radar-label">Controle</text>
+                  <text x="276" y="144" text-anchor="start" class="radar-label">Caos</text>
+                  <text x="160" y="266" text-anchor="middle" class="radar-label">Economia</text>
+                  <text x="44" y="144" text-anchor="end" class="radar-label">Diplomacia</text>
+                </svg>
+              </div>
+              <p class="synergy-summary" id="synergy-summary"></p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Epílogo: O Ritual Analógico -->
+    <section class="section section-dark section-finale" id="ritual">
+      <div class="container">
+        <div class="reading-column">
+          <h2>A última jogada sempre acontece fora do tabuleiro</h2>
+          <p>Há um paradoxo fascinante no fato de vivermos a maior era dos jogos de tabuleiro justamente quando carregamos supercomputadores no bolso. Qualquer telefone executa gráficos fotorrealistas e conecta adversários do outro lado do planeta em milissegundos. Ainda assim, cada vez mais adultos e famílias reservam noites inteiras para separar cartas em pilhas, ler manuais em voz alta e empurrar peças de madeira sobre mesas iluminadas por abajures.</p>
+          <p>A resposta talvez seja mais simples do que parecem sugerir relatórios de mercado. Jogos analógicos oferecem presença sem intermediação algorítmica. Eles não enviam notificações no meio do jantar, não medem engajamento por segundo e exigem que todos compartilhem o mesmo ar, o mesmo riso nervoso diante de uma rolagem improvável e o mesmo silêncio cúmplice enquanto alguém decide se confia na promessa do amigo ao lado.</p>
+        </div>
+
+        <figure class="wide-figure">
+          <div class="media-frame ratio-16-9">
+            <img
+              src="assets/images/gathering-around-table.jpg"
+              alt="Cinco amigos animais de fantasia rindo e comemorando em torno de uma mesa redonda de madeira coberta por um mapa de aventura, cartas coloridas e canecas fumegantes ao entardecer"
+              width="1600"
+              height="900"
+              loading="lazy"
+            >
+          </div>
+          <figcaption>Quando a caixa fecha, os pontos evaporam; o que permanece intacto é a memória compartilhada de quem estava sentado em volta da mesa.</figcaption>
+        </figure>
+
+        <div class="reading-column finale-closing">
+          <p>No fim das contas, seja sobre as pedras milenares de Ur, os hexágonos férteis de Catan ou a taverna barulhenta inspirada em <em>Here to Slay</em>, todo tabuleiro é um pretexto generoso. As regras existem para dar forma ao encontro, proteger o tempo livre da dispersão e garantir que, por duas horas inteiras, o único território que importa esteja ao alcance das mãos.</p>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <p>A Mesa Como Território. Ensaio web ilustrado dedicado à cultura e ao design dos jogos de tabuleiro.</p>
+      <a href="#topo" class="footer-top-link">Voltar ao topo</a>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
